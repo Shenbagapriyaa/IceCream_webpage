@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ibaco | Premium Ice Cream</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Nunito:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">ibaco</a>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#menu">Flavors</a>
+                <a href="#cakes">Ice Cream Cakes</a>
+                <a href="#contact">Visit Us</a>
+            </div>
+            <div class="nav-icons">
+                <div class="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1>Scoops of Happiness</h1>
+            <p>Discover real milk ice cream, crafted to perfection.</p>
+            <a href="#menu" class="btn btn-primary">Order Now</a>
+        </div>
+    </header>
+
+    <!-- Menu Section -->
+    <section id="menu" class="section">
+        <div class="container">
+            <h2 class="section-title">Signature Flavors</h2>
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="assets/flavor-choco.jpg" alt="Belgian Chocolate">
+                    </div>
+                    <div class="product-info">
+                        <h3>Belgian Chocolate</h3>
+                        <p class="desc">Rich, dark chocolate ganache swirled in creamy chocolate ice cream.</p>
+                        <div class="price-action">
+                            <span class="price">₹280</span>
+                            <button class="btn btn-add" onclick="addToCart('Belgian Chocolate', 280)">Order</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="assets/flavor-berry.jpg" alt="Berry Bonanza">
+                    </div>
+                    <div class="product-info">
+                        <h3>Berry Bonanza</h3>
+                        <p class="desc">A burst of fresh strawberries, raspberries, and blueberries.</p>
+                        <div class="price-action">
+                            <span class="price">₹260</span>
+                            <button class="btn btn-add" onclick="addToCart('Berry Bonanza', 260)">Order</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="assets/flavor-mango.jpg" alt="Alphonso Mango">
+                    </div>
+                    <div class="product-info">
+                        <h3>Alphonso Mango</h3>
+                        <p class="desc">Made with real Alphonso mango pulp for a tropical delight.</p>
+                        <div class="price-action">
+                            <span class="price">₹240</span>
+                            <button class="btn btn-add" onclick="addToCart('Alphonso Mango', 240)">Order</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="assets/flavor-vanilla.jpg" alt="Bean Vanilla">
+                    </div>
+                    <div class="product-info">
+                        <h3>Bean Vanilla</h3>
+                        <p class="desc">Classic vanilla bean speckled perfection.</p>
+                        <div class="price-action">
+                            <span class="price">₹220</span>
+                            <button class="btn btn-add" onclick="addToCart('Bean Vanilla', 220)">Order</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ice Cream Cakes Section -->
+    <section id="cakes" class="section alt-bg">
+        <div class="container">
+            <h2 class="section-title">Ice Cream Cakes</h2>
+            <div class="cake-showcase">
+                <div class="cake-text">
+                    <h3>Celebrate with Ibaco</h3>
+                    <p>Turn every occasion into a celebration with our handcrafted ice cream cakes. Layers of goodness
+                        that melt in your mouth.</p>
+                    <a href="#" class="btn btn-outline">View Cake Menu</a>
+                </div>
+                <div class="cake-img">
+                    <img src="assets/cake-showcase.jpg" alt="Ice Cream Cake">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h2>ibaco</h2>
+                <p>Making moments special, one scoop at a time.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2024 Ibaco Ice Cream. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
